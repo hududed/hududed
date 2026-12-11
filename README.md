@@ -6,7 +6,7 @@ By day I am technical lead on an ML detection system that runs on small edge com
 
 ## Things you can run
 
-- [**ground-truth**](https://github.com/multimodeai/ground-truth): checks whether a Quran or hadith citation in an AI answer exists and whether the quoted text matches the source. Deterministic, so the check is not one AI grading another. Live as a Chrome extension.
+- [**ground-truth**](https://github.com/multimodeai/ground-truth): checks whether a Quran citation in an AI answer exists, and whether quoted Quran or hadith text matches the source. Deterministic, so the check is not one AI grading another. Live as a Chrome extension.
 - [**kaya-editor**](https://github.com/multimodeai/kaya-editor): a local browser page for reviewing documents that AI agents write. You mark it up and send notes back; nothing is uploaded.
 - [**token-tax-kit**](https://github.com/multimodeai/token-tax-kit): measures what a Claude Code session actually costs, and on purpose prints no "tokens saved" number.
 - [**pyControl**](https://github.com/hududed/pyControl): Python control for a lab instrument rig (laser, Raman spectrometer, motion stage, flip mirror).
