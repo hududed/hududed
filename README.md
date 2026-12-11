@@ -1,16 +1,23 @@
-### Hi there 👋
+# Hud Wahab
 
-[![](https://img.shields.io/badge/🌐website-gray?&style=for-the-badge)](http://www.hudwahab.com/)
-[![](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hudwahab/)
-[![](https://img.shields.io/badge/twitter-%230077B5.svg?&style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/hudwahab)
-[![](https://img.shields.io/badge/googlescholar-%234285F4.svg?&style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=OOlUKgwAAAAJ&hl=en)
+ML engineer in Fort Collins, Colorado. I build ML and LLM systems that have to hold up on real data, and the checks that show whether they do: evaluation written down before anything is scored, release gates that decide which models may run, and models that run on your own hardware.
 
+By day I am technical lead on an ML detection system that runs on small edge computers. Before that I built an on-prem LLM that drafts fixes for security bugs (co-inventor on US patent application US 2026/0236342 A1), and before that a physics PhD and a postdoc in Bayesian optimization.
 
-I'm a research scientist collaborating with NASA and Argonne/Idaho national lab, doing research on bayesian optimization and decision for in-space manufacturing and materials science. I am a member of MRS and AAAI. I lead engineering and AI teams from undergrads to PhDs. Raised 1.6M from NASA & Department of Energy. Conceptualize, author and review journals, whitepapers, govt grant proposals, cited in 100s.
-Here on GitHub you can find research projects as well as open source software developed in my spare time.
+## Things you can run
 
-Support my open source projects by donating: [![PayPal](https://img.shields.io/badge/-PayPal.me-informational?style=flat&logo=PayPal&logoColor=white&link=https://paypal.me/hudwahab?country.x=US&locale.x=en_US)](https://paypal.me/hudwahab?country.x=US&locale.x=en_US)
----
+- [**ground-truth**](https://github.com/multimodeai/ground-truth): checks whether a Quran or hadith citation in an AI answer exists and whether the quoted text matches the source. Deterministic, so the check is not one AI grading another. Live as a Chrome extension.
+- [**kaya-editor**](https://github.com/multimodeai/kaya-editor): a local browser page for reviewing documents that AI agents write. You mark it up and send notes back; nothing is uploaded.
+- [**token-tax-kit**](https://github.com/multimodeai/token-tax-kit): measures what a Claude Code session actually costs, and on purpose prints no "tokens saved" number.
+- [**pyControl**](https://github.com/hududed/pyControl): Python control for a lab instrument rig (laser, Raman spectrometer, motion stage, flip mirror).
 
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=hududed&count_private=true&show_icons=false&theme=default" />
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hududed&theme=default&show_icons=true" />
+## Writing
+
+- [Plain gh Is Hard to Beat: what it costs an AI agent to read GitHub](https://doi.org/10.5281/zenodo.24634662) (2026)
+- [The Token Tax: measuring the ceiling on read-gating in agentic coding sessions](https://doi.org/10.5281/zenodo.24634664) (2026)
+- [What AI models actually read on your page](https://doi.org/10.5281/zenodo.24634666) (2026)
+- Earlier research papers: [Google Scholar](https://scholar.google.com/citations?user=OOlUKgwAAAAJ)
+
+## Elsewhere
+
+[hudwahab.com](https://hudwahab.com) · [LinkedIn](https://www.linkedin.com/in/hudwahab/)
