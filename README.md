@@ -1,11 +1,11 @@
 # Hud Wahab
 
-ML engineer in Fort Collins, Colorado. I build ML and LLM systems that hold up on real data, and the checks that show whether they do.
+ML engineer in Fort Collins, Colorado. I build ML and LLM systems that hold up on real data, and the checks that show whether they do. I focus on private, self-hosted AI for data that cannot go to outside AI services.
 
 - Technical lead on an ML detection system that runs on small edge computers.
-- Built an on-prem LLM that drafts fixes for security bugs. Co-inventor on US patent application US 2026/0236342 A1.
+- Built an on-prem LLM that drafts fixes for security bugs, so the code never leaves the building. Co-inventor on US patent application US 2026/0236342 A1.
 - Physics PhD, then a postdoc in Bayesian optimization.
-- Awarded about $3.6M in federal research funding (NASA EPSCoR, Navy SBIR, US Space Force SBIR).
+- Worked on projects with $3.6M+ in federal research funding (NASA EPSCoR, Navy SBIR, US Space Force SBIR).
 
 ## Things you can run
 
