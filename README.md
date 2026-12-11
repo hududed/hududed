@@ -9,10 +9,9 @@ ML engineer in Fort Collins, Colorado. I build ML and LLM systems that hold up o
 
 ## Things you can run
 
-- [**ground-truth**](https://github.com/multimodeai/ground-truth): checks whether a Quran citation in an AI answer exists, and whether quoted Quran or hadith text matches the source. Deterministic, so the check is not one AI grading another. Live as a Chrome extension.
 - [**kaya-editor**](https://github.com/multimodeai/kaya-editor): a local browser page for reviewing documents that AI agents write. Mark it up, send notes back. Nothing is uploaded.
 - [**token-tax-kit**](https://github.com/multimodeai/token-tax-kit): measures what a Claude Code session actually costs. Prints no "tokens saved" number, on purpose.
-- [**pyControl**](https://github.com/hududed/pyControl): Python control for a lab instrument rig: laser, Raman spectrometer, motion stage, flip mirror.
+- [**ground-truth**](https://github.com/multimodeai/ground-truth): checks whether a Quran citation in an AI answer exists, and whether quoted Quran or hadith text matches the source. Deterministic, so the check is not one AI grading another. Live as a Chrome extension.
 
 ## Writing
 
